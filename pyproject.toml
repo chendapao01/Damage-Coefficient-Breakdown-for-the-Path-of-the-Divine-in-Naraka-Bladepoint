@@ -1,0 +1,17 @@
+[project]
+name = "unreal-mcp"
+version = "0.1.0"
+description = "Cursor MCP server for an Unreal Engine project and a running editor."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp==1.30.0"]
+
+[project.scripts]
+unreal-mcp = "unreal_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["unreal_mcp*"]
